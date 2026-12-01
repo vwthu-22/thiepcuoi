@@ -117,20 +117,20 @@
       "schedules": {
         "19": {
           "note": "Hãy dành chút thời gian đến chia sẻ niềm vui và dùng bữa cơm thân mật cùng gia đình chúng mình tại nhà gái vào lúc",
-          "time": "10:30",
+          "time": "17:00",
           "dayLabel": "Thứ Bảy",
           "dateNum": "19",
           "monthLabel": "Tháng 12",
           "year": "2026",
           "lunar": "(Tức ngày 11/11 Bính Ngọ)",
           "welcomeLabel": "Đón khách",
-          "welcomeTime": "09:30",
+          "welcomeTime": "16:30",
           "startLabel": "Khai tiệc",
-          "startTime": "11:00"
+          "startTime": "17:30"
         },
         "20": {
           "note": "Hãy dành chút thời gian đến chia sẻ niềm vui và dùng bữa cơm thân mật cùng gia đình chúng mình tại nhà trai vào lúc",
-          "time": "10:30",
+          "time": "10:00",
           "dayLabel": "Chủ Nhật",
           "dateNum": "20",
           "monthLabel": "Tháng 12",
@@ -139,19 +139,19 @@
           "welcomeLabel": "Đón khách",
           "welcomeTime": "09:30",
           "startLabel": "Khai tiệc",
-          "startTime": "11:00"
+          "startTime": "10:30"
         }
       },
-      "time": "10:30",
+      "time": "17:00",
       "dayLabel": "Thứ Bảy",
       "dateNum": "19",
       "monthLabel": "Tháng 12",
       "year": "2026",
       "lunar": "(Tức ngày 11/11 Bính Ngọ)",
       "welcomeLabel": "Đón khách",
-      "welcomeTime": "09:30",
+      "welcomeTime": "16:30",
       "startLabel": "Khai tiệc",
-      "startTime": "11:00"
+      "startTime": "17:30"
     },
     "location": {
       "label": "Địa điểm",
